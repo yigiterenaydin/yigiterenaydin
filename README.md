@@ -64,10 +64,22 @@
 
 ---
 
+## 🐍 Mein Beitrags-Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yigiterenaydin/yigiterenaydin/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yigiterenaydin/yigiterenaydin/output/github-snake.svg" />
+    <img alt="Snake-Animation aus meinen GitHub-Beiträgen" src="https://raw.githubusercontent.com/yigiterenaydin/yigiterenaydin/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
 ## 🔗 Verbinde dich mit mir
 
 <p align="center">
-  <a href="mailto:yigit.eren.aydin@gmail.com">
+  <a href="mailto:eren.yigit.aydin@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/yigiterenaydin">
